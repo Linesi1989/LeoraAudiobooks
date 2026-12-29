@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ab_bg">#000000</color>
+    <color name="ab_surface">#0F1118</color>
+    <color name="ab_amber">#F59E0B</color>
+    <color name="ab_white">#FFFFFF</color>
+    <color name="ab_black">#0B0D12</color>
+    <color name="ab_sec">#B5BCC7</color>
+    <color name="ab_muted">#7A8291</color>
+</resources>
